@@ -52,6 +52,7 @@ function App() {
           placeholder='Password'
           readOnly
           ref={passwordRef}
+          
         />
         <button 
         onClick={copyPasswordToClipboard}
